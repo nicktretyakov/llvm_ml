@@ -1,0 +1,3 @@
+    Finished `release` profile [optimized] target(s) in 0.06s
+     Running `target/release/llvm-ml-opt benchmark ./benchmarks_ir/heavy_loop.bc`
+Error: "Файл модели \"rf_ir_model.bin\" не найден. Сначала выполните команду `train`."

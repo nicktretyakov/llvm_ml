@@ -1,0 +1,5 @@
+/target
+/benchmarks_ir
+*.bin
+*.bc
+*.ll
